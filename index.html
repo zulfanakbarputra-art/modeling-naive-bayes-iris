@@ -10,12 +10,20 @@
   <main>
 
     <header>
-      <h1>Prediksi Spesies Iris Dengan Perhitungan Gaussian</h1>
+      <h1 id="judul-halaman">Prediksi Spesies Iris Dengan Perhitungan Gaussian</h1>
       <p id="info-model"></p>
     </header>
 
     <div class="isi-prediksi">
       <form id="form-prediksi">
+        <div class="field">
+          <label for="jenis-nb">Jenis Naive Bayes</label>
+          <select id="jenis-nb" name="jenis-nb">
+            <option value="gaussian" selected>Gaussian NB</option>
+            <option value="categorical">Categorical NB</option>
+          </select>
+        </div>
+
         <div class="grup-ukuran">
           <div class="field">
             <label for="sepal-length">Sepal length (cm)</label>
@@ -34,6 +42,7 @@
             <input type="number" id="petal-width" step="any" min="0" placeholder="3.1" required>
           </div>
         </div>
+
         <button type="submit" id="tombol-prediksi">Prediksi Gaussian</button>
       </form>
 
